@@ -1,0 +1,36 @@
+====================================================================
+  XAI AS EVE: SHAP & LIME vs NEURAL EVE vs ALICE'S ENCRYPTION
+  Generated: 2026-04-08 17:02:26
+====================================================================
+
+RESEARCH QUESTION
+────────────────────────────────────────────────────────────────────
+Can XAI methods (SHAP/LIME) outperform a trained neural Eve
+attacker at cracking neural encryption — and how does attack
+success evolve as Alice's encryption improves over training?
+
+RESULTS TABLE
+────────────────────────────────────────────────────────────────────
+  EPOCH         EVE     SHAP     LIME   DETECTOR
+  ──────────────────────────────────────────────
+  1          0.5289   0.7125   0.7219     0.9088
+  5          0.6237   0.7188   0.7188     0.9206
+  15         0.7146   0.7281   0.7000     0.9194
+  30         0.7716   0.7031   0.7094     0.8239
+  60         0.8197   0.7188   0.6937     0.8350
+  100        0.8721   0.7219   0.7219     0.8630
+
+KEY FINDINGS
+────────────────────────────────────────────────────────────────────
+1. SHAP outperformed neural Eve in 3/6 checkpoints
+2. LIME outperformed neural Eve in 2/6 checkpoints
+3. SHAP early recovery: 71.2%  →  late: 72.2%
+4. Eve early accuracy:  52.9%  →  late: 87.2%
+
+OUTPUT CHARTS
+────────────────────────────────────────────────────────────────────
+  recovery_over_time.png   — main result
+  bar_comparison.png       — per-checkpoint bar chart
+  sensitivity_heatmap.png  — which bits are most vulnerable
+  leakage_over_time.png    — leakage score over training
+====================================================================

@@ -1,0 +1,62 @@
+[
+  {
+    "epoch": 1,
+    "eve_accuracy": 0.5289,
+    "shap_recovery": 0.7125,
+    "lime_recovery": 0.7219,
+    "detector_accuracy": 0.9088,
+    "leaking_bits": 16,
+    "shap_beats_eve": true,
+    "lime_beats_eve": true
+  },
+  {
+    "epoch": 5,
+    "eve_accuracy": 0.6237,
+    "shap_recovery": 0.7188,
+    "lime_recovery": 0.7188,
+    "detector_accuracy": 0.9206,
+    "leaking_bits": 16,
+    "shap_beats_eve": true,
+    "lime_beats_eve": true
+  },
+  {
+    "epoch": 15,
+    "eve_accuracy": 0.7146,
+    "shap_recovery": 0.7281,
+    "lime_recovery": 0.7,
+    "detector_accuracy": 0.9194,
+    "leaking_bits": 16,
+    "shap_beats_eve": true,
+    "lime_beats_eve": false
+  },
+  {
+    "epoch": 30,
+    "eve_accuracy": 0.7716,
+    "shap_recovery": 0.7031,
+    "lime_recovery": 0.7094,
+    "detector_accuracy": 0.8239,
+    "leaking_bits": 16,
+    "shap_beats_eve": false,
+    "lime_beats_eve": false
+  },
+  {
+    "epoch": 60,
+    "eve_accuracy": 0.8197,
+    "shap_recovery": 0.7188,
+    "lime_recovery": 0.6937,
+    "detector_accuracy": 0.835,
+    "leaking_bits": 16,
+    "shap_beats_eve": false,
+    "lime_beats_eve": false
+  },
+  {
+    "epoch": 100,
+    "eve_accuracy": 0.8721,
+    "shap_recovery": 0.7219,
+    "lime_recovery": 0.7219,
+    "detector_accuracy": 0.863,
+    "leaking_bits": 16,
+    "shap_beats_eve": false,
+    "lime_beats_eve": false
+  }
+]
